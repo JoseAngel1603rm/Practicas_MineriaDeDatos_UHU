@@ -55,7 +55,8 @@ class menu:
                 return self.highlighted_option  
 
     def runMenu(self):
-        return curses.wrapper(self._loop) #Inicializa curses y lo utiliza mientras se esté ejecutando la función especificada.
+        option = curses.wrapper(self._loop) #Inicializa curses y lo utiliza mientras se esté ejecutando la función especificada.
+        self.options[self.highlighted_option].execute()  
 
     def cursesCooldown(self, time):
         curses.napms(time)  

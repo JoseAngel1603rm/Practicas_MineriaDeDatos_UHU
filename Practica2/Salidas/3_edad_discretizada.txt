@@ -1,0 +1,13 @@
+0      Mediana edad
+1       Tercer edad
+2       Tercer edad
+3            Adulto
+4            Adulto
+           ...     
+298          Adulto
+299     Tercer edad
+300    Mediana edad
+301    Mediana edad
+302          Adulto
+Name: age, Length: 303, dtype: category
+Categories (3, str): ['Adulto' < 'Mediana edad' < 'Tercer edad']
